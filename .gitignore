@@ -1,0 +1,6 @@
+dist/
+release_assets/
+*.user
+*.suo
+.DS_Store
+Thumbs.db
